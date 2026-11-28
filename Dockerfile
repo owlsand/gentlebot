@@ -26,7 +26,7 @@ RUN pip install --no-cache-dir pip==24.0 wheel pip-tools && \
     PIP_FIND_LINKS=/wheels pip install --no-cache-dir \
       --require-hashes --no-index --find-links=/wheels \
       -r requirements.lock && \
-    rm -rf /wheels requirements.unhashed.txt requirements.lock
+    rm -rf /wheels requirements.unhashed.txt requirements.lock /root/.cache/pip-tools /root/.cache/pip
 
 # Copy your app code
 COPY . .
